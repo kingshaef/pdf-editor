@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online PDF Editor</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.10.377/pdf.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Online PDF Editor</h1>
+    <div class="toolbar">
+      <input type="file" id="uploadPDF" accept="application/pdf">
+      <button id="addTextBtn">Add Text</button>
+      
+      <div class="format-buttons">
+        <button id="boldBtn"><b>B</b></button>
+        <button id="italicBtn"><i>I</i></button>
+        <button id="underlineBtn"><u>U</u></button>
+      </div>
+
+      <div class="color-section">
+        <span>Text Color:</span>
+        <div class="color-palette" id="textColorPalette"></div>
+      </div>
+
+      <div class="color-section">
+        <span>BG Color:</span>
+        <div class="color-palette" id="bgColorPalette"></div>
+      </div>
+
+      <button id="printPDF">Print PDF</button>
+    </div>
+    <div id="pdfViewer"></div>
+  </div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
